@@ -1,2 +1,2 @@
-# minidplyr2
+# minidplyr
 Learning repo - For Advanved R course
